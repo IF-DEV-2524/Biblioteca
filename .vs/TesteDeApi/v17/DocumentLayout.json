@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|c:\\users\\iv_ha\\desktop\\treino\\testedeapi\\testedeapi\\services\\livros\\livroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|solutionrelative:testedeapi\\services\\livros\\livroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|c:\\users\\iv_ha\\desktop\\treino\\testedeapi\\testedeapi\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|solutionrelative:testedeapi\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|c:\\users\\iv_ha\\desktop\\treino\\testedeapi\\testedeapi\\controller\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|solutionrelative:testedeapi\\controller\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|c:\\users\\iv_ha\\desktop\\treino\\testedeapi\\testedeapi\\services\\livros\\livrosinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|solutionrelative:testedeapi\\services\\livros\\livrosinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|c:\\users\\iv_ha\\desktop\\treino\\testedeapi\\testedeapi\\services\\author\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|solutionrelative:testedeapi\\services\\author\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|c:\\users\\iv_ha\\desktop\\treino\\testedeapi\\testedeapi\\data\\dto\\bookdto\\bookcreationdto.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|solutionrelative:testedeapi\\data\\dto\\bookdto\\bookcreationdto.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|c:\\users\\iv_ha\\desktop\\treino\\testedeapi\\testedeapi\\models\\livrosmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|solutionrelative:testedeapi\\models\\livrosmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|c:\\users\\iv_ha\\desktop\\treino\\testedeapi\\testedeapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|solutionrelative:testedeapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|c:\\users\\iv_ha\\desktop\\treino\\testedeapi\\testedeapi\\models\\authormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|solutionrelative:testedeapi\\models\\authormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|c:\\users\\iv_ha\\desktop\\treino\\testedeapi\\testedeapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{288EB0CD-3DDC-4900-8559-DBA76EA7AA59}|TesteDeApi\\TesteDeApi.csproj|solutionrelative:testedeapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Services\\Author\\AuthorService.cs",
+              "RelativeDocumentMoniker": "TesteDeApi\\Services\\Author\\AuthorService.cs",
+              "ToolTip": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Services\\Author\\AuthorService.cs",
+              "RelativeToolTip": "TesteDeApi\\Services\\Author\\AuthorService.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAEwM0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:22:34.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Models\\ResponseModel.cs",
+              "RelativeDocumentMoniker": "TesteDeApi\\Models\\ResponseModel.cs",
+              "ToolTip": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Models\\ResponseModel.cs",
+              "RelativeToolTip": "TesteDeApi\\Models\\ResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:39:31.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LivroController.cs",
+              "DocumentMoniker": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Controller\\LivroController.cs",
+              "RelativeDocumentMoniker": "TesteDeApi\\Controller\\LivroController.cs",
+              "ToolTip": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Controller\\LivroController.cs",
+              "RelativeToolTip": "TesteDeApi\\Controller\\LivroController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAiwEEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:22:03.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookCreationDto.cs",
+              "DocumentMoniker": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Data\\Dto\\BookDto\\BookCreationDto.cs",
+              "RelativeDocumentMoniker": "TesteDeApi\\Data\\Dto\\BookDto\\BookCreationDto.cs",
+              "ToolTip": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Data\\Dto\\BookDto\\BookCreationDto.cs",
+              "RelativeToolTip": "TesteDeApi\\Data\\Dto\\BookDto\\BookCreationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:11:14.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LivroService.cs",
+              "DocumentMoniker": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Services\\Livros\\LivroService.cs",
+              "RelativeDocumentMoniker": "TesteDeApi\\Services\\Livros\\LivroService.cs",
+              "ToolTip": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Services\\Livros\\LivroService.cs",
+              "RelativeToolTip": "TesteDeApi\\Services\\Livros\\LivroService.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAArwN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T21:26:09.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LivrosInterface.cs",
+              "DocumentMoniker": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Services\\Livros\\LivrosInterface.cs",
+              "RelativeDocumentMoniker": "TesteDeApi\\Services\\Livros\\LivrosInterface.cs",
+              "ToolTip": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Services\\Livros\\LivrosInterface.cs",
+              "RelativeToolTip": "TesteDeApi\\Services\\Livros\\LivrosInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:21:31.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TesteDeApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TesteDeApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T17:06:40.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LivrosModel.cs",
+              "DocumentMoniker": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Models\\LivrosModel.cs",
+              "RelativeDocumentMoniker": "TesteDeApi\\Models\\LivrosModel.cs",
+              "ToolTip": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Models\\LivrosModel.cs",
+              "RelativeToolTip": "TesteDeApi\\Models\\LivrosModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T00:48:40.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthorModel.cs",
+              "DocumentMoniker": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Models\\AuthorModel.cs",
+              "RelativeDocumentMoniker": "TesteDeApi\\Models\\AuthorModel.cs",
+              "ToolTip": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Models\\AuthorModel.cs",
+              "RelativeToolTip": "TesteDeApi\\Models\\AuthorModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T21:16:02.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Program.cs",
+              "RelativeDocumentMoniker": "TesteDeApi\\Program.cs",
+              "ToolTip": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\Program.cs",
+              "RelativeToolTip": "TesteDeApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T23:23:44.954Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
