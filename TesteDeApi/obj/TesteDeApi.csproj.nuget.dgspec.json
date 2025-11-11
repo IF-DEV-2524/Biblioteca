@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\TesteDeApi.csproj": {}
+    "C:\\Users\\iv_ha\\Desktop\\treino\\Biblioteca\\TesteDeApi\\TesteDeApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\TesteDeApi.csproj": {
+    "C:\\Users\\iv_ha\\Desktop\\treino\\Biblioteca\\TesteDeApi\\TesteDeApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\TesteDeApi.csproj",
+        "projectUniqueName": "C:\\Users\\iv_ha\\Desktop\\treino\\Biblioteca\\TesteDeApi\\TesteDeApi.csproj",
         "projectName": "TesteDeApi",
-        "projectPath": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\TesteDeApi.csproj",
+        "projectPath": "C:\\Users\\iv_ha\\Desktop\\treino\\Biblioteca\\TesteDeApi\\TesteDeApi.csproj",
         "packagesPath": "C:\\Users\\iv_ha\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\obj\\",
+        "outputPath": "C:\\Users\\iv_ha\\Desktop\\treino\\Biblioteca\\TesteDeApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

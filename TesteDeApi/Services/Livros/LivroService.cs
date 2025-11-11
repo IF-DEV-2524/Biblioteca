@@ -12,8 +12,6 @@ namespace TesteDeApi.Services.Livros
         // propriedade privada de leitura
         private readonly AppDbContext _context;
         // teremos acesso ao banco
-
-
         public LivroService(AppDbContext context)
         {
             _context = context;
@@ -36,18 +34,17 @@ namespace TesteDeApi.Services.Livros
                 if (booksList == null)
                 {
                     Resp.Mensagem = $"Lista de livros carregada com sucesso.";
-                    return Resp;
                 }
-                Resp.Dados = booksList;
-                Resp.Mensagem = $"Lista de livros carregada com sucesso.\nTotal de livros : {booksList.Count}";
-
-
+                else
+                {
+                    Resp.Dados = booksList;
+                    Resp.Mensagem = $"Lista de livros carregada com sucesso.\nTotal de livros : {booksList.Count}";
+                }
             }
             catch (Exception ex)
             {
                 Resp.Mensagem = $"{"Não foram identificados livros"}";
                 Resp.Status = false;
-
             }
             return Resp;
         }
@@ -60,6 +57,7 @@ namespace TesteDeApi.Services.Livros
         public async Task<ResponseModel<LivrosModel>> SearchBookById(int idBook)
         {
             ResponseModel<LivrosModel> Resp = new ResponseModel<LivrosModel>();
+            Resp.Status = true;
 
             try
             {
@@ -69,20 +67,17 @@ namespace TesteDeApi.Services.Livros
                 {
                     Resp.Dados = booksList;
                     Resp.Mensagem = $"Livro localizado.";
-                    Resp.Status = true;
+
                 }
                 else
                 {
                     Resp.Mensagem = $"Nenhum livro localizado com o Id : {idBook}";
-                    Resp.Status = true;
                 }
-
             }
             catch (Exception ex)
             {
                 Resp.Mensagem = $"{ex.Message}";
                 Resp.Status = false;
-
             }
             return Resp;
         }
@@ -95,6 +90,8 @@ namespace TesteDeApi.Services.Livros
         public async Task<ResponseModel<List<LivrosModel>>> CreationBook(BookCreationDto bookDto, string AuthorName, string surname, DateTime DataDeNascimento)
         {
             var Resp = new ResponseModel<List<LivrosModel>>();
+
+            // valida data de nascimento do autor, se superior a data atual quer dizer que é inválida, poderiamos ter inclusas outras validações porém como treino não há necessidade
             if (DataDeNascimento > DateTime.Now)
             {
                 Resp.Mensagem = $"Data de Nascimento inválida pois é maior que a data atual({DateTime.Now.Date})";
@@ -102,7 +99,6 @@ namespace TesteDeApi.Services.Livros
             }
             else
             {
-
                 try
                 {
                     // Buscar autor existente
@@ -122,11 +118,8 @@ namespace TesteDeApi.Services.Livros
                             Sobrenome = surname,
                             DataNascimento = DataDeNascimento
                         };
-
                         _context.Author.Add(author);
-
                     }
-
 
                     // Criar o livro e associar o autor
                     var bookNew = new LivrosModel
@@ -164,7 +157,7 @@ namespace TesteDeApi.Services.Livros
         public async Task<ResponseModel<LivrosModel>> EditionBook(BookEditionDto bookDto, string titleNew)
         {
             ResponseModel<LivrosModel> Resp = new ResponseModel<LivrosModel>();
-
+            Resp.Status = true;
             try
             {
                 var book = await _context.Livros.FirstOrDefaultAsync(fBook => fBook.Id == bookDto.Id);
@@ -187,12 +180,10 @@ namespace TesteDeApi.Services.Livros
                     {
                         Resp.Mensagem = $"Nenhuma diferença entre o título existente e o novo título.";
                     }
-                    Resp.Status = true;
                 }
                 else
                 {
                     Resp.Mensagem = $"Nenhum livro localizado com o Id : {bookDto.Id}";
-                    Resp.Status = true;
                 }
 
             }
@@ -200,7 +191,6 @@ namespace TesteDeApi.Services.Livros
             {
                 Resp.Mensagem = $"{ex.Message}";
                 Resp.Status = false;
-
             }
             return Resp;
         }
@@ -213,37 +203,37 @@ namespace TesteDeApi.Services.Livros
         public async Task<ResponseModel<List<LivrosModel>>> DeleteBook(int idBook)
         {
             ResponseModel<List<LivrosModel>> Resp = new ResponseModel<List<LivrosModel>>();
+
+            Resp.Status = true;
+
             try
             {
-                LivrosModel bookDelete = await _context.Livros.FirstOrDefaultAsync(fBook => fBook.Id == idBook);
+                LivrosModel bookDelete = await _context.Livros.Include(i => i.AuthorModel).FirstOrDefaultAsync(fBook => fBook.Id == idBook);
 
                 if (bookDelete != null)
                 {
-                    _context.Livros.Remove(bookDelete); // já podemos remover o livro pois o mesmo foi encontrado
+                    int qtdAuthor = Convert.ToInt32(_context.Livros.Include(i => i.AuthorModel).Count(s => s.AuthorModel.Id == bookDelete.AuthorModel.Id)); // buscamos por todos os livros que possuem o autorautor
 
-                    int qtdAuthor = Convert.ToInt32(_context.Livros.Include(i => i.AuthorModel).Count(s => s.Id == bookDelete.AuthorModel.Id)); // buscamos por todos os livros que possuem o autorautor
-
-                    if (qtdAuthor == 1) // quanto tivermos apenas um autor relacionado ao livro, podemos deletar o author da base pois na livrartia já não temos livros desse author
+                    if (qtdAuthor != 0) // quanto tivermos apenas um autor relacionado ao livro, podemos deletar o author da base pois na livrartia já não temos livros desse author
                     {
                         var author = await _context.Author.FirstOrDefaultAsync(fa => fa.Id == bookDelete.AuthorModel.Id);
 
                         if (author != null)
-                        {               
+                        {
                             _context.Author.Remove(author);
-                           
                         }
                     }
+
+                    _context.Livros.Remove(bookDelete); // já podemos remover o livro pois o mesmo foi encontrado
 
                     await _context.SaveChangesAsync();
 
                     Resp.Dados = await _context.Livros.ToListAsync();
                     Resp.Mensagem = "Livro deletado com sucesso";
-                    Resp.Status = true;
                 }
                 else
                 {
                     Resp.Mensagem = "Nenhum livro localizado para exclusão";
-                    Resp.Status = true;
                 }
             }
             catch (Exception Ex)
@@ -252,7 +242,6 @@ namespace TesteDeApi.Services.Livros
                 Resp.Status = false;
             }
             return Resp;
-
         }
     }
 }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "0j3iLpA8xAE=",
+  "dgSpecHash": "8rKDaVyrApE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\iv_ha\\Desktop\\treino\\TesteDeApi\\TesteDeApi\\TesteDeApi.csproj",
+  "projectFilePath": "C:\\Users\\iv_ha\\Desktop\\treino\\Biblioteca\\TesteDeApi\\TesteDeApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\iv_ha\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\iv_ha\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
